@@ -1,0 +1,6 @@
+{
+  "python.analysis.extraPaths": [
+    "./backend/myenv/Lib/site-packages"
+  ],
+  "python.pythonPath": "./backend/myenv/Scripts/python.exe"
+}
